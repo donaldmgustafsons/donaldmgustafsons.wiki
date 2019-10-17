@@ -1,4 +1,4 @@
-![](https://mensbeautyhealth.in/wp-content/uploads/2019/09/Best-Hair-Wax-for-Men-in-India.jpg)
+        ![](https://mensbeautyhealth.in/wp-content/uploads/2019/09/Best-Hair-Wax-for-Men-in-India.jpg)
 
 
 Hair gels certainly are a styling important for anybody that enjoys experimenting with looks. From adding amount to determining curls and taming flyaways, this item is very flexible with regards to facilitating various looks and types. Nevertheless, using a terrible product is able to make your hair flat and lifeless. Following, I have put together, a summary of the top ten hair styling gels offered in India.
